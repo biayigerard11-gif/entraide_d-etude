@@ -1,0 +1,595 @@
+/* ==========================================================================
+   1. Variables et réinitialisation de base
+   ========================================================================== */
+:root {
+  --couleur-principale: #1e3a8a;
+  --couleur-principale-foncee: #172554;
+  --couleur-accent-clair: #eff6ff;
+  --couleur-texte: #1f2937;
+  --couleur-texte-secondaire: #4b5563;
+  --couleur-texte-discret: #6b7280;
+  --couleur-fond: #f9fafb;
+  --blanc: #ffffff;
+  --bordure: #e5e7eb;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--couleur-texte);
+  background-color: var(--couleur-fond);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* ==========================================================================
+   2. En-tête, navigation et pied de page
+   ========================================================================== */
+header {
+  background-color: var(--blanc);
+  border-bottom: 1px solid var(--bordure);
+  padding: 1rem 0;
+}
+
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.25rem;
+  color: var(--couleur-principale);
+  text-decoration: none;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--couleur-texte);
+  font-weight: 500;
+}
+
+nav a:hover,
+nav a.actif {
+  color: var(--couleur-principale);
+  border-bottom: 2px solid var(--couleur-principale);
+  padding-bottom: 3px;
+}
+
+main {
+  flex: 1;
+  padding: 2.5rem 0;
+}
+
+.intro-page {
+  margin-top: 0.6rem;
+  margin-bottom: 2rem;
+  color: var(--couleur-texte-secondaire);
+}
+
+footer {
+  background-color: var(--blanc);
+  border-top: 1px solid var(--bordure);
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  color: var(--couleur-texte-discret);
+}
+
+/* ==========================================================================
+   3. Boutons
+   ========================================================================== */
+.btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.7rem 1.4rem;
+  background-color: var(--couleur-principale);
+  color: var(--blanc);
+  text-decoration: none;
+  border: none;
+  border-radius: 5px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: var(--couleur-principale-foncee);
+}
+
+.btn-secondaire {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.7rem 1.4rem;
+  background-color: var(--blanc);
+  color: var(--couleur-principale);
+  border: 1px solid var(--couleur-principale);
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: 500;
+}
+
+.btn-secondaire:hover {
+  background-color: var(--couleur-accent-clair);
+}
+
+/* ==========================================================================
+   4. Page d'accueil (index.html)
+   ========================================================================== */
+.bandeau-annonce {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  background-color: var(--couleur-accent-clair);
+  border: 1px solid #bfdbfe;
+  border-left: 4px solid var(--couleur-principale);
+  border-radius: 8px;
+  padding: 0.9rem 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.badge-annonce {
+  background-color: var(--couleur-principale);
+  color: var(--blanc);
+  font-size: 0.78rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  padding: 0.25rem 0.65rem;
+  border-radius: 4px;
+}
+
+.bandeau-annonce p {
+  font-size: 0.94rem;
+  color: var(--couleur-texte);
+}
+
+.bandeau-annonce a {
+  color: var(--couleur-principale);
+  font-weight: bold;
+  text-decoration: underline;
+  margin-left: 0.3rem;
+}
+
+.hero-accueil {
+  background-color: var(--blanc);
+  border: 1px solid var(--bordure);
+  border-radius: 10px;
+  padding: 2rem;
+  margin-bottom: 2.5rem;
+}
+
+.hero-accueil h1 {
+  font-size: 1.8rem;
+  color: #111827;
+  margin-bottom: 0.75rem;
+}
+
+.hero-accueil p {
+  color: var(--couleur-texte-secondaire);
+  max-width: 720px;
+}
+
+.actions-hero {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1.25rem;
+}
+
+.section-niveaux,
+.section-rubriques {
+  margin-bottom: 2.5rem;
+}
+
+.grille-niveaux,
+.grille-rubriques {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.carte-niveau,
+.bloc-rubrique {
+  background-color: var(--blanc);
+  border: 1px solid var(--bordure);
+  border-radius: 8px;
+  padding: 1.4rem;
+}
+
+.carte-niveau h3,
+.bloc-rubrique h3 {
+  font-size: 1.1rem;
+  color: var(--couleur-principale);
+  margin-bottom: 0.5rem;
+}
+
+.carte-niveau p,
+.bloc-rubrique p {
+  font-size: 0.92rem;
+  color: var(--couleur-texte-secondaire);
+}
+
+.lien-carte {
+  display: inline-block;
+  margin-top: 1rem;
+  color: var(--couleur-principale);
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 0.92rem;
+}
+
+.lien-carte:hover {
+  text-decoration: underline;
+}
+
+/* ==========================================================================
+   5. Page cours et annales (cours.html)
+   ========================================================================== */
+.filtres-niveau {
+  display: flex;
+  gap: 0.8rem;
+  margin: 1.5rem 0 1rem;
+  flex-wrap: wrap;
+}
+
+.badge-nav {
+  background-color: #e0e7ff;
+  color: var(--couleur-principale);
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.badge-nav:hover {
+  background-color: var(--couleur-principale);
+  color: var(--blanc);
+}
+
+.filtres-matieres {
+  display: flex;
+  gap: 0.6rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.puce-matiere {
+  background-color: var(--blanc);
+  color: var(--couleur-texte);
+  border: 1px solid var(--bordure);
+  padding: 0.4rem 0.85rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 0.86rem;
+  font-weight: 500;
+}
+
+.puce-matiere:hover {
+  border-color: var(--couleur-principale);
+  color: var(--couleur-principale);
+  background-color: var(--couleur-accent-clair);
+}
+
+.bloc-niveau {
+  margin-bottom: 2.5rem;
+}
+
+.grille-ressources {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.carte-doc {
+  background: var(--blanc);
+  border: 1px solid var(--bordure);
+  border-radius: 8px;
+  padding: 1.4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.carte-doc:target {
+  border-color: var(--couleur-principale);
+  box-shadow: 0 0 0 3px rgba(30, 58, 138, 0.18);
+  scroll-margin-top: 1.5rem;
+}
+
+.etiquette {
+  display: inline-block;
+  width: fit-content;
+  font-size: 0.75rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  padding: 0.25rem 0.6rem;
+  border-radius: 4px;
+  margin-bottom: 0.8rem;
+}
+
+.etiquette.cours {
+  background-color: #dbeafe;
+  color: #1e40af;
+}
+
+.etiquette.td {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.etiquette.examen {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.carte-doc h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.carte-doc p {
+  font-size: 0.92rem;
+  color: var(--couleur-texte-secondaire);
+  margin-bottom: 1.2rem;
+}
+
+.btn-telecharger {
+  display: inline-block;
+  text-align: center;
+  background-color: var(--couleur-principale);
+  color: var(--blanc);
+  text-decoration: none;
+  padding: 0.6rem 1rem;
+  border-radius: 5px;
+  font-size: 0.9rem;
+}
+
+.btn-telecharger:hover {
+  background-color: var(--couleur-principale-foncee);
+}
+
+.retour-haut {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 2rem;
+}
+
+.btn-retour-haut {
+  display: inline-block;
+  padding: 0.55rem 1rem;
+  background-color: var(--blanc);
+  color: var(--couleur-principale);
+  border: 1px solid var(--couleur-principale);
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.btn-retour-haut:hover {
+  background-color: var(--couleur-principale);
+  color: var(--blanc);
+}
+
+/* ==========================================================================
+   6. Page révisions et méthode (revision.html)
+   ========================================================================== */
+.section-methode {
+  margin-top: 2.5rem;
+}
+
+.table-responsive {
+  overflow-x: auto;
+  margin-top: 1rem;
+  background: var(--blanc);
+  border: 1px solid var(--bordure);
+  border-radius: 8px;
+}
+
+.table-planning {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 620px;
+}
+
+.table-planning th,
+.table-planning td {
+  padding: 0.9rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--bordure);
+  font-size: 0.92rem;
+}
+
+.table-planning th {
+  background-color: var(--couleur-accent-clair);
+  color: var(--couleur-principale);
+  font-weight: bold;
+}
+
+.table-planning tr:last-child td {
+  border-bottom: none;
+}
+
+.badge-niveau {
+  display: inline-block;
+  background-color: #e0e7ff;
+  color: var(--couleur-principale);
+  font-weight: bold;
+  font-size: 0.78rem;
+  padding: 0.2rem 0.55rem;
+  border-radius: 12px;
+}
+
+.grille-methode {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.carte-methode {
+  background: var(--blanc);
+  border: 1px solid var(--bordure);
+  border-left: 4px solid var(--couleur-principale);
+  border-radius: 8px;
+  padding: 1.3rem;
+}
+
+.carte-methode h3 {
+  font-size: 1.05rem;
+  margin-bottom: 0.5rem;
+  color: var(--couleur-principale);
+}
+
+.carte-methode p {
+  font-size: 0.92rem;
+  color: #374151;
+}
+
+/* ==========================================================================
+   7. Page contribuer (contribuer.html)
+   ========================================================================== */
+.grille-contribution {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.75rem;
+  align-items: start;
+}
+
+.carte-charte,
+.carte-formulaire {
+  background-color: var(--blanc);
+  border: 1px solid var(--bordure);
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.carte-charte h2,
+.carte-formulaire h2 {
+  font-size: 1.2rem;
+  color: var(--couleur-principale);
+  margin-bottom: 1rem;
+}
+
+.liste-charte {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.liste-charte li {
+  font-size: 0.93rem;
+  color: #374151;
+  padding-left: 0.8rem;
+  border-left: 3px solid var(--couleur-principale);
+}
+
+.formulaire-doc {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.ligne-double {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+.champ-groupe {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.champ-groupe label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--couleur-texte);
+}
+
+.champ-groupe input,
+.champ-groupe select,
+.champ-groupe textarea {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 5px;
+  font-family: inherit;
+  font-size: 0.92rem;
+  color: #111827;
+  background-color: var(--blanc);
+}
+
+.champ-groupe input:focus,
+.champ-groupe select:focus,
+.champ-groupe textarea:focus {
+  outline: none;
+  border-color: var(--couleur-principale);
+}
+
+.champ-groupe input[type="file"] {
+  padding: 0.45rem;
+  background-color: var(--couleur-fond);
+}
+
+/* ==========================================================================
+   8. Adaptation mobile (Responsive)
+   ========================================================================== */
+@media (max-width: 600px) {
+  header .container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  nav ul {
+    justify-content: center;
+    gap: 0.8rem 1.1rem;
+  }
+
+  nav a {
+    font-size: 0.92rem;
+  }
+
+  .hero-accueil {
+    padding: 1.4rem;
+  }
+
+  .hero-accueil h1 {
+    font-size: 1.45rem;
+  }
+}

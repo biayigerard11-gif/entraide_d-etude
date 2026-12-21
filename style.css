@@ -1,0 +1,263 @@
+/* ==========================================================================
+   CSS COMPLET POUR LA PAGE D'ACCUEIL (index.html)
+   ========================================================================== */
+
+/* 1. Variables et base */
+:root {
+  --couleur-principale: #1e3a8a;
+  --couleur-principale-foncee: #172554;
+  --couleur-accent-clair: #eff6ff;
+  --couleur-texte: #1f2937;
+  --couleur-texte-secondaire: #4b5563;
+  --couleur-texte-discret: #6b7280;
+  --couleur-fond: #f9fafb;
+  --blanc: #ffffff;
+  --bordure: #e5e7eb;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--couleur-texte);
+  background-color: var(--couleur-fond);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* 2. En-tête et navigation */
+header {
+  background-color: var(--blanc);
+  border-bottom: 1px solid var(--bordure);
+  padding: 1rem 0;
+}
+
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.25rem;
+  color: var(--couleur-principale);
+  text-decoration: none;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--couleur-texte);
+  font-weight: 500;
+}
+
+nav a:hover,
+nav a.actif {
+  color: var(--couleur-principale);
+  border-bottom: 2px solid var(--couleur-principale);
+  padding-bottom: 3px;
+}
+
+main {
+  flex: 1;
+  padding: 2.5rem 0;
+}
+
+/* 3. Bandeau d'annonces */
+.bandeau-annonce {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  background-color: var(--couleur-accent-clair);
+  border: 1px solid #bfdbfe;
+  border-left: 4px solid var(--couleur-principale);
+  border-radius: 8px;
+  padding: 0.9rem 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.badge-annonce {
+  background-color: var(--couleur-principale);
+  color: var(--blanc);
+  font-size: 0.78rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  padding: 0.25rem 0.65rem;
+  border-radius: 4px;
+}
+
+.bandeau-annonce p {
+  font-size: 0.94rem;
+  color: var(--couleur-texte);
+}
+
+.bandeau-annonce a {
+  color: var(--couleur-principale);
+  font-weight: bold;
+  text-decoration: underline;
+  margin-left: 0.3rem;
+}
+
+/* 4. Section d'accroche (Hero) et boutons */
+.hero-accueil {
+  background-color: var(--blanc);
+  border: 1px solid var(--bordure);
+  border-radius: 10px;
+  padding: 2rem;
+  margin-bottom: 2.5rem;
+}
+
+.hero-accueil h1 {
+  font-size: 1.8rem;
+  color: #111827;
+  margin-bottom: 0.75rem;
+}
+
+.hero-accueil p {
+  color: var(--couleur-texte-secondaire);
+  max-width: 720px;
+}
+
+.actions-hero {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1.25rem;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.7rem 1.4rem;
+  background-color: var(--couleur-principale);
+  color: var(--blanc);
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.btn:hover {
+  background-color: var(--couleur-principale-foncee);
+}
+
+.btn-secondaire {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.7rem 1.4rem;
+  background-color: var(--blanc);
+  color: var(--couleur-principale);
+  border: 1px solid var(--couleur-principale);
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: 500;
+}
+
+.btn-secondaire:hover {
+  background-color: var(--couleur-accent-clair);
+}
+
+/* 5. Grilles niveaux et rubriques */
+.section-niveaux,
+.section-rubriques {
+  margin-bottom: 2.5rem;
+}
+
+.grille-niveaux,
+.grille-rubriques {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.carte-niveau,
+.bloc-rubrique {
+  background-color: var(--blanc);
+  border: 1px solid var(--bordure);
+  border-radius: 8px;
+  padding: 1.4rem;
+}
+
+.carte-niveau h3,
+.bloc-rubrique h3 {
+  font-size: 1.1rem;
+  color: var(--couleur-principale);
+  margin-bottom: 0.5rem;
+}
+
+.carte-niveau p,
+.bloc-rubrique p {
+  font-size: 0.92rem;
+  color: var(--couleur-texte-secondaire);
+}
+
+.lien-carte {
+  display: inline-block;
+  margin-top: 1rem;
+  color: var(--couleur-principale);
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 0.92rem;
+}
+
+.lien-carte:hover {
+  text-decoration: underline;
+}
+
+/* 6. Pied de page et responsive */
+footer {
+  background-color: var(--blanc);
+  border-top: 1px solid var(--bordure);
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  color: var(--couleur-texte-discret);
+}
+
+@media (max-width: 600px) {
+  header .container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  nav ul {
+    justify-content: center;
+    gap: 0.8rem 1.1rem;
+  }
+
+  nav a {
+    font-size: 0.92rem;
+  }
+
+  .hero-accueil {
+    padding: 1.4rem;
+  }
+
+  .hero-accueil h1 {
+    font-size: 1.45rem;
+  }
+}

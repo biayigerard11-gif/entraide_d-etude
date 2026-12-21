@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cours & Annales - Portail Entraide LMD</title>
+  <link rel="stylesheet" href="cours.css">
+</head>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<body id="haut-de-page">
+  <!-- En-tête et navigation -->
+  <header>
+    <div class="container">
+      <a href="index.html" class="logo">Entraide LMD</a>
+      <nav aria-label="Navigation principale">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="cours.html" class="actif">Cours &amp; Annales</a></li>
+          <li><a href="revision.html">Révisions &amp; Méthode</a></li>
+          <li><a href="http://localhost/entraide_etude/contribuer.php">Contribuer</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Contenu principal -->
+  <main class="container">
+    <h1>Ressources par niveau (Système LMD)</h1>
+
+    <!-- Barre d'ancres par niveau -->
+    <div class="filtres-niveau">
+      <a href="#niveau-l1" class="badge-nav">Licence 1 (L1)</a>
+      <a href="#niveau-l2" class="badge-nav">Licence 2 (L2)</a>
+      <a href="#niveau-l3" class="badge-nav">Licence 3 (L3)</a>
+    </div>
+
+    <!-- Barre de raccourcis par matière -->
+    <div class="filtres-matieres" aria-label="Filtrer par matière">
+      <a href="#toutes-matieres" class="puce-matiere">Tout afficher</a>
+      <a href="#matiere-compta" class="puce-matiere">Comptabilité Analytique</a>
+      <a href="#matiere-algo" class="puce-matiere">Algorithmique &amp; C</a>
+      <a href="#matiere-anglais" class="puce-matiere">Anglais des Affaires</a>
+    </div>
+
+    <div id="toutes-matieres">
+
+      <!-- Section Licence 1 -->
+      <section id="niveau-l1" class="bloc-niveau">
+        <h2>Licence 1 — Semestres 1 &amp; 2</h2>
+        <div class="grille-ressources">
+          <article class="carte-doc">
+            <span class="etiquette cours">Résumé de cours</span>
+            <h3>Introduction à l'Informatique de Gestion</h3>
+            <p>Architecture des ordinateurs, systèmes d'exploitation et outils bureautiques essentiels.</p>
+            <a href="c:\wamp\www\entraide_etude\INFORMATIQUE L1-LMD2025-2026.pdf" class="btn-telecharger" download>
+              Télécharger (PDF)
+            </a>
+          </article>
+
+          <article class="carte-doc">
+            <span class="etiquette td">TD Corrigé</span>
+            <h3>Comptabilité Générale (SYSCOHADA)</h3>
+            <p>Journal, grand livre, balance et établissement du bilan d'ouverture avec corrigés.</p>
+            <a href="c:\wamp\www\entraide_etude\COMPTABILITE FINANCIERE UNIKIN VEROUILLE.pdf" class="btn-telecharger" download>
+              Télécharger (PDF)
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section Licence 2 -->
+      <section id="niveau-l2" class="bloc-niveau">
+        <h2>Licence 2 — Semestres 3 &amp; 4</h2>
+        <div class="grille-ressources">
+          <article id="matiere-compta" class="carte-doc">
+            <span class="etiquette cours">Résumé de cours</span>
+            <h3>Comptabilité Analytique (SYSCOHADA)</h3>
+            <p>Méthode des coûts complets, répartition primaire et secondaire avec exemples chiffrés.</p>
+            <a href="c:\wamp\www\entraide_etude\COMPTABILITE FINANCIERE UNIKIN VEROUILLE.pdf" class="btn-telecharger" download>
+              Télécharger (PDF)
+            </a>
+          </article>
+
+          <article id="matiere-algo" class="carte-doc">
+            <span class="etiquette td">TD Corrigé</span>
+            <h3>Algorithmique &amp; Programmation</h3>
+            <p>Série d'exercices résolus sur les tableaux, boucles et structures conditionnelles.</p>
+            <a href="c:\wamp\www\entraide_etude\ALGORITHMIQUE.pdf" class="btn-telecharger" download>
+              Télécharger (PDF)
+            </a>
+          </article>
+
+          <article id="matiere-anglais" class="carte-doc">
+            <span class="etiquette examen">Annale d'examen</span>
+            <h3>Anglais des Affaires (Session 2025)</h3>
+            <p>Sujet d'examen complet accompagné d'une proposition de corrigé type.</p>
+            <a href="c:\wamp\www\entraide_etude\Business English 2 L2 LMD GAF 2026.pdf" class="btn-telecharger" download>
+              Télécharger (PDF)
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section Licence 3 -->
+      <section id="niveau-l3" class="bloc-niveau">
+        <h2>Licence 3 — Semestres 5 &amp; 6</h2>
+        <div class="grille-ressources">
+          <article class="carte-doc">
+            <span class="etiquette cours">Résumé de cours</span>
+            <h3>Gestion Financière &amp; Analyse de Bilan</h3>
+            <p>Soldes intermédiaires de gestion, capacité d'autofinancement et ratios financiers.</p>
+            <a href="documents/l3/resume-gestion-financiere.pdf" class="btn-telecharger" download>
+              Télécharger (PDF)
+            </a>
+          </article>
+
+          <article class="carte-doc">
+            <span class="etiquette examen">Annale d'examen</span>
+            <h3>Bases de Données &amp; SQL (Session 2025)</h3>
+            <p>Modélisation MCD/MLD et requêtes SQL d'interrogation avec propositions de correction.</p>
+            <a href="c:\wamp\www\entraide_etude\MÉTHODE DE PROGRAMME.pdf" class="btn-telecharger" download>
+              Télécharger (PDF)
+            </a>
+          </article>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- Bouton retour en haut -->
+    <div class="retour-haut">
+      <a href="#haut-de-page" class="btn-retour-haut" aria-label="Retour en haut de la page">
+        ↑ Retour en haut
+      </a>
+    </div>
+  </main>
+
+  <!-- Pied de page -->
+  <footer>
+    <p>&copy; 2026 Portail d'Entraide Étudiante — Partage libre entre étudiants.</p>
+  </footer>
+
+</body>
+</html>
